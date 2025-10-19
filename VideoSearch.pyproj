@@ -1,0 +1,80 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>982b104b-5098-4f89-a7dc-ac32907243a6</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>SearchApp\backend\VideoSearch.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>VideoSearch</Name>
+    <RootNamespace>VideoSearch</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="SearchApp\backend\chat.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SearchApp\frontend\admin\admin_1.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SearchApp\frontend\admin\admin_2.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SearchApp\frontend\login.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SearchApp\frontend\admin\upload.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SearchApp\frontend\fitpass\fitpass_planner.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SearchApp\frontend\fitpass\fitpass_profile.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SearchApp\frontend\premium\premium_planner.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SearchApp\frontend\premium\premium_profile.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SearchApp\frontend\settings.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SearchApp\backend\state.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SearchApp\backend\VideoSearch.py" />
+    <Compile Include="SearchApp\__init__.py">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="SearchApp\frontend\images\" />
+    <Folder Include="SearchApp\frontend\admin\" />
+    <Folder Include="SearchApp\frontend\premium\" />
+    <Folder Include="SearchApp\frontend\fitpass\" />
+    <Folder Include="SearchApp\backend\" />
+    <Folder Include="SearchApp\" />
+    <Folder Include="SearchApp\frontend\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+  <!-- Uncomment the CoreCompile target to enable the Build command in
+       Visual Studio and specify your pre- and post-build commands in
+       the BeforeBuild and AfterBuild targets below. -->
+  <!--<Target Name="CoreCompile" />-->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+</Project>
