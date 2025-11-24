@@ -9,7 +9,7 @@ from pydantic import BaseModel, Field
 from numpy import random
 import streamlit as st
 from langgraph.graph import StateGraph, START, END
-from tools.graphs import workout_graph
+from graphs import workout_graph
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -141,4 +141,5 @@ workout_tool = StructuredTool.from_function(
     description="Generate a video-based workout plan using TwelveLabs.",
     return_direct=False,
 )
+
 
